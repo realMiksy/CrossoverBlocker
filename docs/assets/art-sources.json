@@ -1,0 +1,54 @@
+{
+  "artwork_owner": "Blue Mammoth Games / Ubisoft",
+  "purpose": "CrossoverBlocker website and README marketing imagery",
+  "assets": [
+    {
+      "file": "brawlhalla-hero-2x.jpg",
+      "source_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/291550/library_hero_2x.jpg?t=1743089367",
+      "resolved_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/291550/library_hero_2x.jpg?t=1743089367",
+      "provenance": "Official Steam CDN, Brawlhalla app 291550 marketing artwork",
+      "width": 3840,
+      "height": 1240,
+      "format": "JPEG",
+      "content_type": "image/jpeg",
+      "sha256": "9cc35cf7b4c6aa1cd8baa28ddaacb587f534432c1ae3d1625c61470189ee0197",
+      "modified": false
+    },
+    {
+      "file": "brawlhalla-logo.png",
+      "source_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/291550/logo.png",
+      "resolved_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/291550/logo.png",
+      "provenance": "Official Steam CDN, Brawlhalla app 291550 marketing artwork",
+      "width": 492,
+      "height": 360,
+      "format": "PNG",
+      "content_type": "image/png",
+      "sha256": "86b344bacad7031685af18df868219274a570eefb01a13e260f02369bb220592",
+      "modified": false
+    },
+    {
+      "file": "brawlhalla-hero.jpg",
+      "source_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/291550/library_hero.jpg",
+      "resolved_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/291550/library_hero.jpg",
+      "provenance": "Official Steam CDN, Brawlhalla app 291550 marketing artwork",
+      "width": 1920,
+      "height": 620,
+      "format": "JPEG",
+      "content_type": "image/jpeg",
+      "sha256": "eefcc74a89a2c99afe7d175098275f3aa1ce7a77e963980efc6ebd32803667fc",
+      "modified": false
+    },
+    {
+      "file": "brawlhalla-header.jpg",
+      "source_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/291550/header.jpg",
+      "resolved_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/291550/header.jpg",
+      "provenance": "Official Steam CDN, Brawlhalla app 291550 marketing artwork",
+      "width": 460,
+      "height": 215,
+      "format": "JPEG",
+      "content_type": "image/jpeg",
+      "sha256": "c6a8e889b362899d5d6663b9da9baecb30286f127de9153086ed445eea082408",
+      "modified": false
+    }
+  ]
+}

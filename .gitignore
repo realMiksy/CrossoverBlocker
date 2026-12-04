@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+app/build/
+app/dist/
+*.spec
+app/*validation*.json
+.venv/
+.DS_Store
