@@ -130,13 +130,16 @@ class AssetTests(unittest.TestCase):
             session = app.CrossoverSession(game, root / 'state')
             fault = [True]
             def failing_write(path, data):
-                if Path(path) == game / 'SFX_Scythe.swf' and fault[0]:
+                if Path(path).resolve() == (game / 'SFX_Scythe.swf').resolve() and fault[0]:
                     fault[0] = False
                     raise OSError('simulated installation failure')
                 atomic_write(path, data)
             with patch.object(app, 'atomic_write', side_effect=failing_write):
                 with self.assertRaises(OSError):
                     session.apply(prepared=({'SFX_Orb.swf': b'new-orb', 'SFX_Scythe.swf': b'new-scythe'}, report()))
+            self.assertFalse(fault[0], 'The simulated write failure must be reached')
+            for name, value in original.items():
+                self.assertEqual((game / name).read_bytes(), value)
             app.CrossoverSession(game, root / 'state').restore()
             for name, value in original.items():
                 self.assertEqual((game / name).read_bytes(), value)
@@ -190,3 +193,4 @@ class AssetTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
